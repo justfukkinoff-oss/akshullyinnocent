@@ -133,6 +133,7 @@ body {
   padding:1.5rem 1rem;
   margin-top:auto;
 }
+.footer { padding-bottom: 100px; }
 .footer-row { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:16; max-width:1400px; margin:0 auto; }
 .footer-name { font-size:16px; color:#fafafa; }
 .footer-link { color:#a1a1aa; text-decoration:none; font-family:'DM Sans',sans-serif; font-size:12px; letter-spacing:0.15em; text-transform:uppercase; }
