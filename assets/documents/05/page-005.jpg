@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=f10d7d7c-4afe-4c95-a5d5-15d0698afbe0
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The official site of AkshUlly InnOcent - Dallas Norton's compilation of court records, music, and evidence." />
+  <title>AkshUlly InnOcent - The Compilation</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head><body class="bg-black">
+  <nav class="nav">
+    <a href="/" class="brand">
+      <div class="brand-text">
+        <div class="rocksalt brand-name">AkshUlly <span class="cyan">InnOcent</span></div>
+        <div class="brand-sub">The Compilation</div>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="/" class="nav-btn active">Main Page</a>
+      <a class='nav-btn' href='/pages/music'>Music</a>
+      <a class='nav-btn' href='/pages/files'>Case Files</a>
+    </div>
+  </nav>
+  <main class="main">
+    <section class="hero">
+      <div class="hero-blob"></div>
+      <div class="hero-inner">
+        <div class="badge"><span class="pulse"></span> A Complete Compilation</div>
+        <h1 class="hero-name">Dallas Norton</h1>
+        <p class="hero-is">~IS~</p>
+        <h2 class="rocksalt hero-aka">AkshUlly InnOcent</h2>
+        <p class="hero-tag">"Guilty Men Dont Want More Attention"<br />"INNOCENT MEN BEG FOR IT"</p>
+      </div>
+    </section>
+    <div class="metallic"></div>
+
+    <section class="section">
+      <div class="section-label">
+        <div class="section-kicker"><strong class="cyan"> Dallas Norton has nothing to hide. So he's making it all public.</strong></div>
+        <h2 class="section-title">The Story</h2>
+      </div>
+      <div class="scroll-box">
+        <p class="intro">This site exists to share the truth. Through music that tells the story, and through the documents that prove it.</p>
+        <hr />
+        <div class="kicker">Dallas wrote:</div>
+        <blockquote class="quote">
+          I am a father.<br />
+          I was a business owner.<br />
+          I believed in our Justice System.<br />
+          I trusted in the presumption of innocence.<br /><br />
+          I refused every "plea deal" that was offered.<br />
+          I refused to claim guilt for a crime I did not commit.<br />
+          I refused to let fear compromise my character.<br /><br />
+          For that principle, I was punished. What was originally a single charge became 2 — what originally the prosecutor thought only deserved 8, then 5, then 2 years in prison, now deserved <strong>2 Life sentences.</strong><br /><br />
+          <strong class="cyan">With ZERO evidence. None, Nada, Zip, Zilch.</strong>
+          <ul class="list">
+            <li>No medical evidence.</li>
+            <li>No physical evidence.</li>
+            <li>No forensic evidence.</li>
+            <li>No D.N.A. evidence.</li>
+            <li>No investigation evidence.</li>
+            <li>No interrogation evidence.</li>
+          </ul>
+          Nothing but an accusation — inconsistent, changing locations, evolving with every telling, and contradicting the initial story documented by police.<br /><br />
+          I was subjected to a trial of lies, destroyed evidence, prosecutorial misconduct, and judicial indifference. <br /><br /> My life has been destroyed.<br /> My name has been irrevocably tarnished.<br /> My children are being raised without their father.<br /><br />
+          But I do not regret the choice I made. I sit in prison today knowing I did everything I could. I did not compromise my integrity.<br /><br />
+          Yes, I am angry and I am hurt. But I am also <span class="cyan">INNOCENT</span> and I am fighting back — using the only things I have left.<br /><br />
+          <strong class="cyan">THE TRUTH ~&~ THE PROOF</strong>
+        </blockquote>
+        <p>With the full court record and the evidence the jury never heard or saw — <strong>NOW RELEASED</strong> — the world can see what the courts continue to turn a blind eye to.</p>
+        <p>The sworn testimony alone proves a <strong class="cyan">FACTUAL IMPOSSIBILITY</strong> — The newly provided evidence only supports what the complainant and her mother repeatedly testified to under oath—Dallas Norton did not live there during the ONLY timeframe the complainant EVER alleged.</p><br />
+        <p><strong>Dallas Norton is wrongfully convicted, wrongfully imprisoned, and ACTUALLY INNOCENT.</strong></p>
+        <p class="case-footer">Cleveland County, Oklahoma · Case No. CF-2019-1273</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">
+        <div class="section-kicker">The Updates</div>
+        <h2 class="section-title">What's New</h2>
+      </div>
+      <div class="update-grid">
+        <article class="update-card">
+          <div class="update-meta"><span class="update-category">Court Record</span><span class="update-date">May 2026</span></div>
+          <h3 class="update-title">Full redacted case file now live</h3>
+          <p class="update-body">Every transcript, brief, and order from the entire case is now publicly viewable here — 30 documents, no downloads, view-only.</p>
+        </article>
+        <article class="update-card">
+          <div class="update-meta"><span class="update-category">Appeal</span><span class="update-date">May 2026</span></div>
+          <h3 class="update-title">OCCA Denial of Post-Conviction Appeal</h3>
+          <p class="update-body">Oklahoma Courts continue to refuse to engage with the facts. The OCCA has now joined in the output of demonstrably FALSE assertions in their opinion.</p>
+        </article>
+        <article class="update-card">
+          <div class="update-meta"><span class="update-category">Music</span><span class="update-date">April 2026</span></div>
+          <h3 class="update-title">26 tracks now streaming</h3>
+          <p class="update-body">All released songs are now playable on the Music page, including new podcast features. More tracks in production from new handwritten lyrics.</p>
+        </article>
+        <article class="update-card">
+          <div class="update-meta"><span class="update-category">Appeal</span><span class="update-date">March 2026</span></div>
+          <h3 class="update-title">Petition in Error filed</h3>
+          <p class="update-body">Brief in Support of Appeal From Final Judgement Denying Application for Post-Conviction Relief filed with the Oklahoma Court of Criminal Appeals.</p>
+        </article>
+        <article class="update-card">
+          <div class="update-meta"><span class="update-category">Site</span><span class="update-date">January 2026</span></div>
+          <h3 class="update-title">Site launched</h3>
+          <p class="update-body">The Compilation is Complete. One Man. One Case. Zero Proof. 50 years for a crime that never happened. - All the proof in one place.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-label">
+        <div class="section-kicker">My Opinion</div>
+        <h2 class="section-title">From the Cell</h2>
+      </div>
+      <div class="rant-box">
+        <article class="rant-post">
+          <div class="rant-meta"><span class="rant-date">May 2026</span></div>
+          <h3 class="rant-title">Oklahoma Courts Continue Their Silence</h3>
+          <p class="rant-body">Oklahoma Courts continue to refuse to engage with the facts. The OCCA has now joined in the output of demonstrably FALSE assertions in their opinion. They cannot dispute the clear record showing factual impossibility — so they simply ignore it.</p>
+        </article>
+        <hr class="rant-divider" />
+        <article class="rant-post">
+          <div class="rant-meta"><span class="rant-date">May 6, 2026</span></div>
+          <h3 class="rant-title">They Don't Want You to Read These Documents</h3>
+          <p class="rant-body">If the State has nothing to hide, Why have they spent four years fighting to prevent this case from receiving any meaningful review?<br /><br />
+          There's a reason the prosecutor's "evidence" never made it into the courtroom - Not a single piece of forensic, medical, physical, or D.N.A. evidence. - There isn't any.<br />
+          There's a reason the accusation kept changing location, severity and times. — It isn't true.<br /><br />
+          I have nothing to hide. So I've asked someone to put all of it on the internet. So everyone can - Read the transcripts. Read the orders. Read the briefs and see for yourself.</p>
+        </article>
+        <hr class="rant-divider" />
+        <article class="rant-post">
+          <div class="rant-meta"><span class="rant-date">April 22, 2026</span></div>
+          <h3 class="rant-title">Pro Se Power-House</h3>
+          <p class="rant-body">I'm not a lawyer. I'm not a law student. But I sit in a cell every day with the case file open and a pen in my hand, I study law and I write my own briefs.<br /><br />
+          No lawyer is going to care about me like I care about me. So I'm the lawyer now. The corrupt Oklahoma courts can keep ignoring me — but the truth will outlive their indifference.</p>
+        </article>
+        <hr class="rant-divider" />
+        <article class="rant-post">
+          <div class="rant-meta"><span class="rant-date">March 14, 2026</span></div>
+          <h3 class="rant-title">Why the Music Matters</h3>
+          <p class="rant-body">I write lyrics by hand on a canteen notepad or whatever useless D.O.C. form I can find and mail them out to a friend who turns them into songs with A-I. This to me is no different than the way a studio uses computers, mixing boards and auto-tune. Technology is Technology, for my situation, it is my only option.<br /><br />
+          Every word is mine. Every memory is mine. Every bar of frustration, every line about my kids, every verse about a corrupt courtroom is mine. AI is just the new studio. The heart is 100% me.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta-wrap">
+      <a class='cta-primary' href='/pages/files'>Read The Court Record →</a>
+      <a class='cta-secondary' href='/pages/music'>Listen To The Music</a>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-row">
+      <div class="rocksalt footer-name">AkshUlly <span class="cyan">InnOcent</span></div>
+      <div class="footer-links">
+        <a href="/" class="footer-link">Main Page</a>
+        <a class='footer-link' href='/pages/music'>Music</a>
+        <a class='footer-link' href='/pages/files'>Case Files</a>
+      </div>
+    </div>
+    <div class="footer-legal">Cleveland County, Oklahoma · Case CF-2019-1273 · OK-DOC-RECORD</div>
+  </footer>
+</body>
+</html>
