@@ -30,12 +30,15 @@
 
     <div class="music-grid" style="display:grid;grid-template-columns:1.4fr 1fr;gap:20px;align-items:start;">
       <div style="display:flex;flex-direction:column;gap:20px;">
+
         <div class="card">
-          <div class="card-header">Songs (24)</div>
+          <div class="card-header">Songs (<span id="songs-count">24</span>)</div>
           <div class="custom-scrollbar" style="max-height:600px;overflow-y:auto;" id="songs-list">
             <!-- Songs will be populated by music.js -->
           </div>
         </div>
+
+        <div id="player-mount"></div>
 
         <div class="card">
           <div class="card-header">Podcasts</div>
@@ -43,6 +46,7 @@
             <!-- Podcasts will be populated by music.js -->
           </div>
         </div>
+
       </div>
 
       <div class="music-side" style="position:sticky;top:80px;">
